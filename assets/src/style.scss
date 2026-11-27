@@ -1,0 +1,172 @@
+// WordPress admin colors keep 4.5:1 contrast; state is always also given as text.
+$bad: #b32d2e;
+$warn: #8a4b00;
+$ok: #00700e;
+$info: #0a4b78;
+$muted: #50575e;
+$line: #c3c4c7;
+
+.cr-app {
+	max-width: 1200px;
+	margin-top: 12px;
+
+	h2, h3, h4 { margin-top: 1.2em; }
+	.cr-step-heading { margin-top: .4em; font-size: 1.4em; }
+	.cr-step-heading:focus { outline: 2px solid #2271b1; outline-offset: 2px; }
+}
+
+.cr-nav {
+	display: flex;
+	gap: 16px;
+	border-bottom: 1px solid $line;
+	padding-bottom: 8px;
+
+	a[aria-current="page"] { font-weight: 600; text-decoration: underline; color: #1d2327; }
+}
+
+.cr-app a:focus-visible,
+.cr-app button:focus-visible,
+.cr-app select:focus-visible,
+.cr-app input:focus-visible,
+.cr-scroll:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.cr-steps {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 24px;
+	list-style: none;
+	margin: 16px 0;
+	padding: 0;
+
+	li { color: $muted; display: flex; align-items: center; gap: 4px; }
+	li.is-current { color: #1d2327; font-weight: 600; }
+	li.is-done { color: $ok; }
+	.cr-steps__n {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 24px;
+		height: 24px;
+		border-radius: 50%;
+		border: 2px solid currentColor;
+		font-size: 12px;
+	}
+	li.is-current .cr-steps__n { background: #1d2327; color: #fff; border-color: #1d2327; }
+}
+
+.cr-field {
+	margin: 12px 0;
+
+	label { display: block; font-weight: 600; margin-bottom: 4px; }
+	.cr-check, label.cr-check { font-weight: 400; display: inline-flex; gap: 4px; align-items: center; }
+	select, input[type="text"] { min-width: 220px; max-width: 100%; }
+}
+
+.cr-check { display: block; margin: 4px 0; }
+
+.cr-inline-fields { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+
+.cr-fieldset {
+	border: 1px solid $line;
+	padding: 8px 12px;
+	margin: 16px 0;
+	background: #fff;
+
+	legend { font-weight: 600; padding: 0 6px; }
+}
+
+.cr-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	margin: 16px 0;
+}
+
+.cr-reason-btn { display: inline-flex; flex-direction: column; gap: 4px; }
+.cr-reason { color: $muted; font-size: 13px; max-width: 46ch; }
+
+.cr-scroll { overflow-x: auto; margin: 12px 0; }
+.cr-table {
+	caption { text-align: left; font-weight: 600; padding: 8px 0; caption-side: top; }
+	th, td { vertical-align: top; }
+	code { background: #f0f0f1; padding: 1px 4px; }
+}
+.cr-diff { margin: 0; padding-left: 16px; list-style: disc; }
+
+.cr-map--bad { td, th { background: #fcf0f1 !important; } td.cr-state { color: $bad; font-weight: 600; } th { border-left: 4px solid $bad; } }
+.cr-map--mapped td.cr-state { color: $ok; }
+.cr-map--ignored td.cr-state { color: $muted; }
+
+.cr-missing {
+	border-left: 4px solid $bad;
+	background: #fcf0f1;
+	padding: 8px 12px;
+	margin: 12px 0;
+	color: #5c0a0b;
+
+	ul { list-style: disc; padding-left: 20px; margin: 4px 0; }
+}
+
+.cr-tiles {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+	gap: 12px;
+	margin: 16px 0;
+
+	.cr-tile { background: #fff; border: 1px solid $line; padding: 10px 12px; margin: 0; }
+	dt { color: $muted; font-size: 13px; margin: 0; }
+	dd { font-size: 24px; font-weight: 600; margin: 4px 0 0; }
+	.cr-tile--bad { border-left: 4px solid $bad; dd { color: $bad; } }
+	.cr-tile--warn { border-left: 4px solid $warn; dd { color: $warn; } }
+}
+
+.cr-facts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 32px;
+	margin: 8px 0;
+
+	dt { color: $muted; font-size: 13px; margin: 0; }
+	dd { margin: 0; font-weight: 600; }
+}
+
+.cr-status { white-space: nowrap; font-weight: 600; }
+.cr-status--ok { color: $ok; }
+.cr-status--warn { color: $warn; }
+.cr-status--bad { color: $bad; }
+.cr-status--info { color: $info; }
+.cr-status--muted { color: $muted; }
+
+.cr-progress { margin: 16px 0; }
+.cr-bar {
+	height: 16px;
+	border: 1px solid #1d2327;
+	background: #fff;
+	border-radius: 3px;
+	overflow: hidden;
+
+	.cr-bar__fill { height: 100%; background: #2271b1; transition: width .4s; }
+}
+
+.cr-pager { display: flex; align-items: center; gap: 12px; margin: 8px 0; }
+
+.cr-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+.cr-empty {
+	background: #fff;
+	border: 1px solid $line;
+	padding: 24px;
+	max-width: 760px;
+	margin-top: 16px;
+}
+
+.cr-section { margin-top: 24px; border-top: 1px solid $line; padding-top: 8px; }
+.cr-template { border-top: 1px solid $line; margin-top: 24px; padding-top: 8px; }
+.cr-modal-body { margin-bottom: 16px; }
+.cr-notice { margin: 8px 0; }
+
+.components-modal__screen-overlay { z-index: 100001; }

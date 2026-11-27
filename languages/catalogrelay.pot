@@ -1,0 +1,2851 @@
+# Copyright (C) 2026 Rotosix
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: CatalogRelay Safe Importer for WooCommerce 0.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/catalogrelay\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-14T09:13:33+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: catalogrelay\n"
+
+#. Plugin Name of the plugin
+#: catalogrelay.php
+msgid "CatalogRelay Safe Importer for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: catalogrelay.php
+msgid "https://wordpress.org/plugins/catalogrelay/"
+msgstr ""
+
+#. Description of the plugin
+#: catalogrelay.php
+msgid "Imports WooCommerce product CSV files safely: bad rows are found before anything is written, an interrupted import resumes where it stopped, only failed rows are retried, and a finished import can be rolled back without undoing the stock your customers already bought."
+msgstr ""
+
+#. Author of the plugin
+#: catalogrelay.php
+msgid "Rotosix"
+msgstr ""
+
+#. Author URI of the plugin
+#: catalogrelay.php
+msgid "https://profiles.wordpress.org/rotosix/"
+msgstr ""
+
+#: src/Admin/Page.php:37
+msgid "CatalogRelay import"
+msgstr ""
+
+#: src/Admin/Page.php:80
+#: vendor-prefixed/rotosix-core/src/Loader/EntryPointRegistry.php:96
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:35
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:307
+msgid "Sorry, you are not allowed to access this page."
+msgstr ""
+
+#: src/Admin/Page.php:82
+msgid "CatalogRelay Safe Importer"
+msgstr ""
+
+#: src/Admin/Page.php:85
+#: src/Plugin.php:213
+msgid "CatalogRelay Safe Importer needs WooCommerce 10.0 or newer to be installed and active."
+msgstr ""
+
+#: src/Admin/Page.php:89
+msgid "The admin app has not been built. Run \"npm install && npm run build\" in the plugin directory."
+msgstr ""
+
+#: src/Admin/Page.php:92
+#: build/index.js:23
+#: build/index.js:30
+#: build/index.js:49
+#: build/index.js:55
+msgid "Loading…"
+msgstr ""
+
+#: src/Admin/Page.php:93
+msgid "The importer needs JavaScript."
+msgstr ""
+
+#: src/Admin/Page.php:160
+#: src/Rest/Routes.php:503
+#: src/Rest/Routes.php:516
+#: src/Rest/Routes.php:560
+#: src/Rest/Routes.php:607
+#: src/Rest/Routes.php:703
+#: src/Rest/Routes.php:768
+msgid "The job does not exist."
+msgstr ""
+
+#: src/Admin/Page.php:183
+msgid "Unknown download."
+msgstr ""
+
+#: src/Admin/SettingsDeclaration.php:29
+msgid "CatalogRelay settings"
+msgstr ""
+
+#: src/Admin/SettingsDeclaration.php:32
+msgid "CatalogRelay Safe Importer settings"
+msgstr ""
+
+#: src/Admin/SettingsDeclaration.php:38
+#: build/index.js:34
+#: build/index.js:35
+msgid "Rollback"
+msgstr ""
+
+#: src/Admin/SettingsDeclaration.php:45
+msgid "Keep rollback snapshots for (days)"
+msgstr ""
+
+#: src/Admin/SettingsDeclaration.php:51
+msgid "After this period an import can no longer be rolled back and its snapshots are deleted. Uploaded files are deleted after 7 days, row logs after 30 days, job summaries after 90 days."
+msgstr ""
+
+#: src/Admin/SettingsDeclaration.php:60
+msgid "Uninstall"
+msgstr ""
+
+#: src/Admin/SettingsDeclaration.php:67
+msgid "Delete all CatalogRelay data when the plugin is deleted"
+msgstr ""
+
+#: src/Admin/SettingsDeclaration.php:71
+msgid "Uploaded files are always deleted. Turn this off to keep the import history, snapshots and settings."
+msgstr ""
+
+#: src/Files/FileStore.php:69
+#: vendor-prefixed/rotosix-core/src/Lifecycle/ControlledDir.php:44
+msgid "The uploads directory is not writable."
+msgstr ""
+
+#: src/Files/FileStore.php:74
+msgid "The import directory could not be created."
+msgstr ""
+
+#: src/Files/FileStore.php:166
+#: src/Files/UploadService.php:49
+msgid "The file could not be stored."
+msgstr ""
+
+#: src/Files/UploadService.php:29
+msgid "Only .csv, .tsv and .txt files can be imported. Spreadsheet files such as XLSX must be saved as CSV first."
+msgstr ""
+
+#: src/Files/UploadService.php:32
+#: src/Files/UploadService.php:253
+msgid "The file is empty (0 bytes)."
+msgstr ""
+
+#: src/Files/UploadService.php:36
+msgid "This looks like a spreadsheet or archive, not a CSV file. Save it as CSV and upload it again."
+msgstr ""
+
+#: src/Files/UploadService.php:43
+#: src/Rest/Routes.php:227
+#: src/Schedule/ScheduledImport.php:103
+msgid "That file is not in the incoming directory."
+msgstr ""
+
+#: src/Files/UploadService.php:46
+msgid "The file changed while it was being read. Wait until it has been written completely and try again."
+msgstr ""
+
+#: src/Files/UploadService.php:77
+#: src/Rest/Routes.php:245
+#: src/Rest/Routes.php:279
+#: src/Rest/Routes.php:366
+msgid "The uploaded file no longer exists."
+msgstr ""
+
+#: src/Files/UploadService.php:124
+msgid "The text encoding is not supported. Save the file as UTF-8, UTF-16 (with BOM) or Windows-1252."
+msgstr ""
+
+#: src/Files/UploadService.php:135
+msgid "The file contains binary data and is not a text CSV."
+msgstr ""
+
+#: src/Files/UploadService.php:135
+#: src/Files/UploadService.php:177
+msgid "The file could not be converted."
+msgstr ""
+
+#: src/Files/UploadService.php:255
+msgid "The file has a header row but no data rows."
+msgstr ""
+
+#: src/Files/UploadService.php:257
+msgid "The file has a quoted field that is never closed, so the rows after it cannot be read. Fix the quotes and upload again."
+msgstr ""
+
+#: src/Files/UploadService.php:259
+msgid "The file could not be read."
+msgstr ""
+
+#: src/Job/JobFactory.php:66
+msgid "Run the check and preview first: the import needs a current preview of this exact file and mapping."
+msgstr ""
+
+#: src/Job/JobFactory.php:72
+msgid "The preview was made for a different file, mapping or options. Run the check again."
+msgstr ""
+
+#: src/Job/JobFactory.php:79
+msgid "Blocking the import on errors needs a preview."
+msgstr ""
+
+#: src/Job/JobFactory.php:98
+msgid "The same import is being created. Wait a moment."
+msgstr ""
+
+#: src/Job/JobFactory.php:155
+#: src/Rest/Routes.php:796
+#: src/Rest/Routes.php:898
+msgid "The import job does not exist."
+msgstr ""
+
+#: src/Job/JobFactory.php:161
+#: src/Rest/Routes.php:705
+msgid "Wait until the import has finished."
+msgstr ""
+
+#: src/Job/JobFactory.php:174
+msgid "A retry or a rollback of this import is being started. Wait a moment."
+msgstr ""
+
+#: src/Job/JobFactory.php:203
+#: build/index.js:20
+msgid "This import has been rolled back, so its failed rows are not retried."
+msgstr ""
+
+#: src/Job/JobFactory.php:207
+msgid "The import file has been deleted after its retention period, so failed rows cannot be retried. The failed-rows CSV can still be downloaded and imported again."
+msgstr ""
+
+#: src/Job/JobFactory.php:211
+msgid "There are no failed rows to retry."
+msgstr ""
+
+#: src/Job/JobFactory.php:258
+msgid "The uploaded file no longer exists. Upload it again."
+msgstr ""
+
+#: src/Job/JobFactory.php:267
+#: src/Rest/Routes.php:376
+msgid "Map at least one matching column: ID or SKU."
+msgstr ""
+
+#: src/Job/JobFactory.php:284
+msgid "None of the fields chosen for the update is known. Choose the fields again."
+msgstr ""
+
+#: src/Job/JobFactory.php:351
+msgid "The rollback storage is full until older rollback points expire. Confirm to continue without a rollback point."
+msgstr ""
+
+#: src/Job/JobFactory.php:423
+msgid "The site keeps too many import log rows and rollback snapshots (over 1,000,000). They are deleted when their retention period ends; start the import again later."
+msgstr ""
+
+#: src/Job/StatusPresenter.php:33
+msgid "Queued"
+msgstr ""
+
+#: src/Job/StatusPresenter.php:34
+msgid "Running"
+msgstr ""
+
+#: src/Job/StatusPresenter.php:35
+msgid "Stalled (not responding)"
+msgstr ""
+
+#: src/Job/StatusPresenter.php:36
+msgid "Paused"
+msgstr ""
+
+#: src/Job/StatusPresenter.php:37
+msgid "Cancelled"
+msgstr ""
+
+#: src/Job/StatusPresenter.php:38
+#: build/index.js:17
+#: build/index.js:47
+#: build/index.js:51
+msgid "Failed"
+msgstr ""
+
+#: src/Job/StatusPresenter.php:39
+msgid "Needs attention"
+msgstr ""
+
+#: src/Job/StatusPresenter.php:40
+msgid "Completed"
+msgstr ""
+
+#: src/Job/StatusPresenter.php:41
+msgid "Completed with warnings"
+msgstr ""
+
+#: src/Job/StatusPresenter.php:42
+msgid "Completed with failed rows"
+msgstr ""
+
+#: src/Job/StatusPresenter.php:43
+msgid "Blocked (nothing was imported)"
+msgstr ""
+
+#: src/Job/StatusPresenter.php:44
+msgid "Rolling back"
+msgstr ""
+
+#: src/Job/StatusPresenter.php:45
+msgid "Rolled back"
+msgstr ""
+
+#: src/Job/StatusPresenter.php:46
+msgid "Rolled back (some conflicts kept)"
+msgstr ""
+
+#: src/Job/StatusPresenter.php:47
+msgid "Partly rolled back"
+msgstr ""
+
+#: src/Lifecycle/SiteHealthTests.php:28
+msgid "CatalogRelay import engine"
+msgstr ""
+
+#: src/Lifecycle/SiteHealthTests.php:35
+msgid "CatalogRelay file storage"
+msgstr ""
+
+#: src/Lifecycle/SiteHealthTests.php:51
+msgid "Neither the iconv nor the mbstring PHP extension is installed: UTF-16 files are converted slowly."
+msgstr ""
+
+#: src/Lifecycle/SiteHealthTests.php:55
+msgid "The products table is not InnoDB, so a product that is interrupted while it is created cannot be rolled back automatically. Rows without SKU are then failed instead of retried."
+msgstr ""
+
+#: src/Lifecycle/SiteHealthTests.php:58
+msgid "CatalogRelay needs attention"
+msgstr ""
+
+#: src/Lifecycle/SiteHealthTests.php:58
+msgid "CatalogRelay can convert files and create products safely"
+msgstr ""
+
+#: src/Lifecycle/SiteHealthTests.php:64
+msgid "Text conversion works and products are created atomically."
+msgstr ""
+
+#: src/Lifecycle/SiteHealthTests.php:81
+msgid "The CatalogRelay import directory is not writable"
+msgstr ""
+
+#: src/Lifecycle/SiteHealthTests.php:87
+msgid "The uploads directory cannot be written, so files cannot be imported."
+msgstr ""
+
+#: src/Lifecycle/SiteHealthTests.php:93
+msgid "The CatalogRelay import directory has a deny rule"
+msgstr ""
+
+#: src/Lifecycle/SiteHealthTests.php:93
+msgid "Protect the CatalogRelay import directory on your web server"
+msgstr ""
+
+#: src/Lifecycle/SiteHealthTests.php:99
+msgid "Uploaded files sit in a directory with a random name and a deny rule (.htaccess and web.config). The rule works where the web server reads these files; it is not tested from outside."
+msgstr ""
+
+#. translators: %s: directory
+#: src/Lifecycle/SiteHealthTests.php:99
+#, php-format
+msgid "Your web server may ignore .htaccess files. Add a rule that denies direct access to %s. The files already have random 128-bit names."
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:318
+msgid "ID"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:319
+msgid "Type"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:320
+msgid "SKU"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:321
+msgid "GTIN, UPC, EAN or ISBN"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:322
+msgid "Parent"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:323
+msgid "Name"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:324
+#: build/index.js:33
+msgid "Published"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:325
+msgid "Is featured?"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:326
+msgid "Visibility in catalog"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:327
+msgid "Short description"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:328
+msgid "Description"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:329
+msgid "Tax status"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:330
+msgid "Tax class"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:331
+msgid "In stock?"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:332
+#: build/index.js:31
+#: build/index.js:33
+msgid "Stock"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:333
+msgid "Manage stock"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:334
+msgid "Low stock amount"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:335
+msgid "Backorders allowed?"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:336
+msgid "Sold individually?"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:337
+msgid "Weight"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:338
+msgid "Length"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:339
+msgid "Width"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:340
+msgid "Height"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:341
+msgid "Allow customer reviews?"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:342
+msgid "Purchase note"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:343
+msgid "Sale price"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:344
+msgid "Regular price"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:345
+msgid "Categories"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:346
+msgid "Tags"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:347
+msgid "Shipping class"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:348
+#: build/index.js:31
+msgid "Images"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:349
+msgid "External URL"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:350
+msgid "Button text"
+msgstr ""
+
+#: src/Mapping/FieldRegistry.php:351
+msgid "Position"
+msgstr ""
+
+#. translators: 1: attribute number, 2: part (name, values, visible, global, default)
+#: src/Mapping/FieldRegistry.php:358
+#, php-format
+msgid "Attribute %1$d %2$s"
+msgstr ""
+
+#: src/Pipeline/Messages.php:25
+msgid "The price is not a valid number (letters, currency symbols and negative values are not allowed)."
+msgstr ""
+
+#: src/Pipeline/Messages.php:28
+msgid "The price uses a different decimal separator than the store. Choose the decimal separator of the file in the import options."
+msgstr ""
+
+#: src/Pipeline/Messages.php:31
+msgid "The stock quantity is not a whole number."
+msgstr ""
+
+#: src/Pipeline/Messages.php:34
+msgid "A numeric column contains a value that is not a number."
+msgstr ""
+
+#: src/Pipeline/Messages.php:37
+msgid "The value is not one this column accepts."
+msgstr ""
+
+#. translators: %s: comma separated list of accepted values
+#: src/Pipeline/Messages.php:41
+#, php-format
+msgid "Accepted values: %s."
+msgstr ""
+
+#: src/Pipeline/Messages.php:45
+msgid "The ID is not a positive whole number."
+msgstr ""
+
+#: src/Pipeline/Messages.php:48
+msgid "A new product needs a name."
+msgstr ""
+
+#: src/Pipeline/Messages.php:51
+msgid "This product type cannot be imported (supported: simple, external, variable, variation)."
+msgstr ""
+
+#: src/Pipeline/Messages.php:54
+msgid "The product type in the file differs from the existing product. Converting product types is not supported."
+msgstr ""
+
+#: src/Pipeline/Messages.php:57
+msgid "No product with this ID exists and no SKU or GTIN matched."
+msgstr ""
+
+#: src/Pipeline/Messages.php:60
+msgid "The ID and the SKU belong to different products. Nothing was changed."
+msgstr ""
+
+#: src/Pipeline/Messages.php:63
+msgid "The GTIN belongs to a different product than the ID or SKU."
+msgstr ""
+
+#: src/Pipeline/Messages.php:66
+msgid "The SKU already belongs to a different kind of product or to a variation of another parent."
+msgstr ""
+
+#: src/Pipeline/Messages.php:69
+msgid "The SKU appears earlier in the same file."
+msgstr ""
+
+#: src/Pipeline/Messages.php:72
+msgid "The GTIN, UPC, EAN or ISBN appears earlier in the same file."
+msgstr ""
+
+#: src/Pipeline/Messages.php:75
+msgid "The parent product of this variation does not exist (no placeholder product is created)."
+msgstr ""
+
+#: src/Pipeline/Messages.php:78
+msgid "The variation comes before its parent row. Move the parent row above its variations."
+msgstr ""
+
+#: src/Pipeline/Messages.php:81
+msgid "The variation uses attributes that the parent product does not have."
+msgstr ""
+
+#: src/Pipeline/Messages.php:84
+msgid "WooCommerce cannot create a global attribute with this name (a reserved word or too long). Create the attribute under Products > Attributes or use another name."
+msgstr ""
+
+#: src/Pipeline/Messages.php:87
+msgid "WooCommerce refused to save the product."
+msgstr ""
+
+#: src/Pipeline/Messages.php:90
+msgid "The import was interrupted and it could not be determined whether this row was written. Retry the row."
+msgstr ""
+
+#: src/Pipeline/Messages.php:93
+msgid "The import was interrupted repeatedly while writing this row and gave up on it."
+msgstr ""
+
+#: src/Pipeline/Messages.php:96
+msgid "An unexpected error occurred while importing this row."
+msgstr ""
+
+#: src/Pipeline/Messages.php:99
+msgid "The row was not imported because the server stayed low on memory."
+msgstr ""
+
+#: src/Pipeline/Messages.php:102
+msgid "No existing product matched (update-only mode)."
+msgstr ""
+
+#: src/Pipeline/Messages.php:105
+msgid "The product already exists (create-only mode)."
+msgstr ""
+
+#: src/Pipeline/Messages.php:108
+msgid "This row type is not supported yet."
+msgstr ""
+
+#: src/Pipeline/Messages.php:111
+msgid "An image could not be downloaded; the product was imported without it."
+msgstr ""
+
+#: src/Pipeline/Messages.php:114
+msgid "An image URL was blocked (private or reserved address, or an unsafe URL)."
+msgstr ""
+
+#: src/Pipeline/Messages.php:117
+msgid "A new attribute value was added to the parent product."
+msgstr ""
+
+#: src/Pipeline/Messages.php:120
+msgid "Removing images with [clear] is not supported; the images were left unchanged."
+msgstr ""
+
+#: src/Pipeline/Messages.php:123
+msgid "The row has neither ID nor SKU: it will be created, and a row key prevents duplicates when the import is resumed."
+msgstr ""
+
+#: src/Pipeline/Messages.php:126
+msgid "The sale price is higher than the regular price."
+msgstr ""
+
+#: src/Pipeline/Messages.php:129
+msgid "A new product has no price."
+msgstr ""
+
+#: src/Pipeline/Messages.php:132
+msgid "The product changed while the import was interrupted; the newer value was kept."
+msgstr ""
+
+#: src/Pipeline/Messages.php:135
+msgid "The price changed after the import."
+msgstr ""
+
+#: src/Pipeline/Messages.php:138
+msgid "The status changed after the import."
+msgstr ""
+
+#: src/Pipeline/Messages.php:141
+msgid "The product was edited after the import."
+msgstr ""
+
+#: src/Pipeline/Messages.php:144
+msgid "An order refers to this product, so it is not moved to the trash."
+msgstr ""
+
+#: src/Pipeline/Messages.php:147
+msgid "The restored stock would be negative and was set to zero."
+msgstr ""
+
+#: src/Pipeline/Messages.php:150
+msgid "The product was deleted or trashed after the import and is skipped."
+msgstr ""
+
+#: src/Rest/Routes.php:177
+msgid "The file is larger than the upload limit. Put it in the server incoming directory and choose it there."
+msgstr ""
+
+#: src/Rest/Routes.php:177
+msgid "The file is larger than the upload limit of this server. Ask your host to raise upload_max_filesize, or have an administrator configure the server incoming directory (CATALOGRELAY_INCOMING_DIR)."
+msgstr ""
+
+#: src/Rest/Routes.php:181
+msgid "No file was sent."
+msgstr ""
+
+#: src/Rest/Routes.php:184
+msgid "The server could not store the uploaded file: its temporary directory is missing or not writable, or a PHP extension stopped the upload. Ask your host to check the PHP upload settings."
+msgstr ""
+
+#: src/Rest/Routes.php:187
+msgid "The upload failed. Try again."
+msgstr ""
+
+#: src/Rest/Routes.php:477
+#: src/Rest/Routes.php:635
+#: src/Rest/Routes.php:713
+msgid "Action Scheduler is not available, so the job cannot run in the background."
+msgstr ""
+
+#: src/Rest/Routes.php:491
+msgid "The job could not be started. Details are in the log."
+msgstr ""
+
+#: src/Rest/Routes.php:612
+msgid "The job is not in a state that allows this action."
+msgstr ""
+
+#: src/Rest/Routes.php:650
+msgid "The retry could not be started. Details are in the log."
+msgstr ""
+
+#: src/Rest/Routes.php:704
+msgid "Only imports can be rolled back."
+msgstr ""
+
+#: src/Rest/Routes.php:706
+msgid "Wait until the retry of this import has finished."
+msgstr ""
+
+#: src/Rest/Routes.php:707
+msgid "This import has no rollback point."
+msgstr ""
+
+#: src/Rest/Routes.php:708
+msgid "The snapshots of this import have been deleted after their retention period."
+msgstr ""
+
+#: src/Rest/Routes.php:709
+#: build/index.js:33
+msgid "This import has already been rolled back."
+msgstr ""
+
+#: src/Rest/Routes.php:710
+msgid "A rollback is already running."
+msgstr ""
+
+#: src/Rest/Routes.php:711
+msgid "The rollback preview is out of date. Run it again."
+msgstr ""
+
+#: src/Rest/Routes.php:712
+msgid "The preview belongs to a different import."
+msgstr ""
+
+#: src/Rest/Routes.php:714
+msgid "The rollback could not be started. Details are in the log."
+msgstr ""
+
+#. translators: %d: number of import parts
+#: src/Rest/Routes.php:733
+#, php-format
+msgid "The rollback of %d newer part of the import was started. Run the rollback again when it has finished."
+msgid_plural "The rollback of %d newer parts of the import was started. Run the rollback again when they have finished."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Rest/Routes.php:771
+msgid "The job is not waiting."
+msgstr ""
+
+#: src/Rest/Routes.php:774
+msgid "The background queue is running; no need to advance the job here."
+msgstr ""
+
+#: src/Rest/Routes.php:800
+msgid "The import file has been deleted, so the image URLs are no longer available."
+msgstr ""
+
+#: src/Rest/Routes.php:806
+msgid "This import is being rolled back, so its images are not downloaded again."
+msgstr ""
+
+#: src/Rest/Routes.php:808
+msgid "This import has been rolled back, so its images are not downloaded again."
+msgstr ""
+
+#: src/Schedule/ScheduledImport.php:100
+msgid "This URL cannot be used: only public http and https addresses on the standard ports are allowed."
+msgstr ""
+
+#: src/Schedule/ScheduledImport.php:106
+msgid "Save a mapping template first: scheduled imports use it."
+msgstr ""
+
+#: src/Schedule/ScheduledImport.php:164
+msgid "Scheduled imports are paused because this does not look like the production site (staging environment paused)."
+msgstr ""
+
+#: src/Schedule/ScheduledImport.php:167
+msgid "The staging guard has not been told that this is the production site. If it is the live shop, open the SafeStep page, choose \"This is the new production site\", then resume the schedules here."
+msgstr ""
+
+#. translators: %s: column names
+#: src/Schedule/ScheduledImport.php:230
+#, php-format
+msgid "Columns of the saved template are missing in the file: %s."
+msgstr ""
+
+#: src/Schedule/ScheduledImport.php:262
+msgid "A scheduled import failed"
+msgstr ""
+
+#: src/Schedule/ScheduledImport.php:264
+msgid "The scheduled import could not be started. The details are in the CatalogRelay log."
+msgstr ""
+
+#: src/Schedule/ScheduledImport.php:304
+msgid "The scheduled file was still being written."
+msgstr ""
+
+#: src/Schedule/ScheduledImport.php:307
+msgid "The scheduled file is missing."
+msgstr ""
+
+#. translators: %s: error code and detail
+#: src/Schedule/ScheduledImport.php:315
+#, php-format
+msgid "The feed could not be downloaded (%s)."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/CliCommands.php:131
+msgid "Pass --hash=<hash> (the plan hash you reviewed)."
+msgstr ""
+
+#. translators: %d: job id
+#: vendor-prefixed/rotosix-core/src/Api/CliCommands.php:166
+#, php-format
+msgid "Job %d started, waiting for it to finish..."
+msgstr ""
+
+#. translators: %s: argument name
+#: vendor-prefixed/rotosix-core/src/Api/CliCommands.php:199
+#, php-format
+msgid "Invalid <%s>: a positive integer is required."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/CliCommands.php:217
+msgid "Unknown --format; use table or json."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/CliCommands.php:250
+msgid "Write commands are disabled in this environment."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/CliCommands.php:253
+#: vendor-prefixed/rotosix-core/src/Api/RestRegistrar.php:63
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/ErrorFactory.php:102
+msgid "This batch has no rollback point."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/ErrorFactory.php:105
+msgid "This batch is being rolled back right now."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/ErrorFactory.php:108
+msgid "The background queue is not available."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/ErrorFactory.php:124
+msgid "The request could not be completed."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/ErrorFactory.php:136
+#: vendor-prefixed/rotosix-core/src/Api/Operations.php:92
+msgid "Plan not found."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/ErrorFactory.php:138
+msgid "The plan has expired. Please preview again."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/ErrorFactory.php:140
+msgid "The plan changed since it was previewed. Please preview again."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/ErrorFactory.php:142
+msgid "This plan cannot be executed: it is a preview, or it has nothing to apply."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/ErrorFactory.php:144
+msgid "The plan is not ready to be confirmed."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/ErrorFactory.php:146
+msgid "The plan can no longer be applied. Please preview again."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/ErrorFactory.php:159
+msgid "Batch not found."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/ErrorFactory.php:161
+msgid "The retention period has passed; rollback is no longer possible."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/ErrorFactory.php:163
+msgid "This batch has already been rolled back."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/Operations.php:56
+msgid "Job not found."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/Operations.php:73
+msgid "Unknown job action."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/Operations.php:76
+msgid "That action does not apply to the job in its current state."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/Operations.php:162
+msgid "The job did not finish in time; it keeps running in the background."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Api/Operations.php:171
+msgid "This process does not have enough memory to run the job; it keeps running in the background."
+msgstr ""
+
+#. translators: %s: product name
+#: vendor-prefixed/rotosix-core/src/Compat/CompatModule.php:64
+#, php-format
+msgid "%s environment"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:60
+msgid "WordPress"
+msgstr ""
+
+#. translators: %s: version
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:60
+#, php-format
+msgid "Update WordPress to %s or newer."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:64
+msgid "PHP"
+msgstr ""
+
+#. translators: %s: version
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:64
+#, php-format
+msgid "Ask your host to upgrade PHP to %s or newer."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:69
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:72
+msgid "WooCommerce"
+msgstr ""
+
+#. translators: %s: version
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:69
+#, php-format
+msgid "Update WooCommerce to %s or newer."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:72
+msgid "Not active"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:72
+msgid "Install and activate WooCommerce."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:72
+msgid "WooCommerce features are turned off until WooCommerce is active."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:78
+msgid "Action Scheduler"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:78
+msgid "Available"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:78
+msgid "Not available"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:78
+msgid "Batch processing is unavailable: it needs the Action Scheduler that ships with WooCommerce."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:82
+msgid "WP-Cron"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:84
+msgid "Disabled"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:84
+msgid "Enabled"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:85
+msgid "WP-Cron is disabled, so queued jobs only run when a real server cron or WP-CLI drives the queue (for example \"wp action-scheduler run\" every minute). Job status stays visible meanwhile."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:93
+msgid "PHP extensions"
+msgstr ""
+
+#. translators: %s: comma-separated list of the missing items (PHP extensions or database tables)
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:97
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:115
+#, php-format
+msgid "Missing: %s"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:98
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:116
+msgid "All present"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:99
+msgid "Enable the missing extensions; features that need them are turned off."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:111
+msgid "Database tables"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:117
+msgid "Deactivate and reactivate the plugin to recreate the tables."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:121
+msgid "Environment type"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:121
+msgid "This site is flagged as production."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:194
+msgid "The environment meets all requirements"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:195
+msgid "The environment has recommendations"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:196
+msgid "The environment has problems"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:226
+msgid "Environment check"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:227
+#: build/index.js:49
+msgid "Check"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:227
+#: build/index.js:38
+#: build/index.js:55
+msgid "Result"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:227
+msgid "Recommendation"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:232
+msgid "Environment report"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/EnvCheck.php:234
+msgid "Copy to clipboard"
+msgstr ""
+
+#. translators: 1: plugin name, 2: required PHP, 3: current PHP
+#: vendor-prefixed/rotosix-core/src/Compat/Gate.php:80
+#, php-format
+msgid "%1$s requires PHP %2$s or newer (this site runs %3$s)."
+msgstr ""
+
+#. translators: 1: plugin name, 2: required WordPress, 3: current WordPress
+#: vendor-prefixed/rotosix-core/src/Compat/Gate.php:83
+#, php-format
+msgid "%1$s requires WordPress %2$s or newer (this site runs %3$s)."
+msgstr ""
+
+#. translators: %s: plugin name
+#: vendor-prefixed/rotosix-core/src/Compat/Gate.php:86
+#, php-format
+msgid "%s requires WooCommerce to be installed and active."
+msgstr ""
+
+#. translators: 1: plugin name, 2: required WooCommerce, 3: current WooCommerce
+#: vendor-prefixed/rotosix-core/src/Compat/Gate.php:89
+#, php-format
+msgid "%1$s requires WooCommerce %2$s or newer (this site runs %3$s)."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Compat/Gate.php:112
+msgid "Plugin could not be activated"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Ledger/LedgerPrivacy.php:80
+msgid "Rollback snapshots"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Ledger/LedgerPrivacy.php:84
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:67
+#: vendor-prefixed/rotosix-core/src/Log/PrivacyBridge.php:89
+msgid "Time (UTC)"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Ledger/LedgerPrivacy.php:88
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:67
+#: vendor-prefixed/rotosix-core/src/Log/PrivacyBridge.php:97
+msgid "Object"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Ledger/LedgerPrivacy.php:92
+msgid "Saved state"
+msgstr ""
+
+#. translators: %s: directory path
+#: vendor-prefixed/rotosix-core/src/Lifecycle/ControlledDir.php:55
+#, php-format
+msgid "The deny rule could not be written. Add a rule that denies direct access to %s."
+msgstr ""
+
+#. translators: %s: directory path
+#: vendor-prefixed/rotosix-core/src/Lifecycle/ControlledDir.php:58
+#, php-format
+msgid "Your web server may ignore .htaccess. Add a rule that denies direct access to %s."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Lifecycle/ExportImport.php:81
+msgid "This is not a valid settings export."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Lifecycle/ExportImport.php:84
+msgid "This export belongs to a different plugin."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Lifecycle/ExportImport.php:88
+msgid "This export was created by a newer version. Please update the plugin and try again."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Lifecycle/ExportImport.php:99
+msgid "Unknown setting."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Lifecycle/ExportImport.php:112
+msgid "Some settings are invalid. Nothing was imported."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Lifecycle/ExportImport.php:118
+msgid "Nothing was imported: some changes need your confirmation. Make them in the settings form first, then import the file again."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Lifecycle/ExportImport.php:122
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:333
+msgid "The settings could not be saved. Please try again."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Lifecycle/ExportImport.php:127
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:379
+msgid "Settings imported."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Loader/EntryPointRegistry.php:102
+msgid "The page has expired. Please refresh and try again."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Loader/SiteHealth.php:103
+msgid "Multiple incompatible Rotosix library major versions detected"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Loader/SiteHealth.php:109
+msgid "Several plugins embed incompatible major versions of the Rotosix library. Each group works independently; updating all Rotosix plugins removes this notice."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/CsvExporter.php:93
+msgid "Export incomplete: a database error stopped it."
+msgstr ""
+
+#. translators: %s: product name
+#: vendor-prefixed/rotosix-core/src/Log/LogHealth.php:207
+#, php-format
+msgid "The %s activity log is writable"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogHealth.php:213
+msgid "Events are being recorded."
+msgstr ""
+
+#. translators: %s: product name
+#: vendor-prefixed/rotosix-core/src/Log/LogHealth.php:219
+#, php-format
+msgid "The %s activity log is not writable"
+msgstr ""
+
+#. translators: %s: product name
+#: vendor-prefixed/rotosix-core/src/Log/LogHealth.php:224
+#, php-format
+msgid "The %s activity log reached its row limit and old entries were removed"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogHealth.php:226
+msgid "The oldest log entries were trimmed to stay under the configured row limit."
+msgstr ""
+
+#. translators: %s: number of log records
+#: vendor-prefixed/rotosix-core/src/Log/LogMaintenance.php:219
+#, php-format
+msgid "This will permanently delete %s log record."
+msgid_plural "This will permanently delete %s log records."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: product name
+#: vendor-prefixed/rotosix-core/src/Log/LogModule.php:92
+#, php-format
+msgid "%s log"
+msgstr ""
+
+#. translators: %s: product name
+#: vendor-prefixed/rotosix-core/src/Log/LogModule.php:114
+#: vendor-prefixed/rotosix-core/src/Log/PrivacyBridge.php:35
+#: vendor-prefixed/rotosix-core/src/Log/PrivacyBridge.php:57
+#, php-format
+msgid "%s activity log"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:48
+#: vendor-prefixed/rotosix-core/src/Log/PrivacyBridge.php:111
+msgid "Activity log"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:50
+msgid "Object type"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:51
+msgid "Object ID"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:52
+msgid "Minimum level"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:54
+msgid "All"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:55
+msgid "Info"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:56
+#: build/index.js:47
+#: build/index.js:51
+msgid "Warning"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:57
+msgid "Error"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:62
+msgid "Filter"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:64
+msgid "Export CSV"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:67
+msgid "Level"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:67
+#: vendor-prefixed/rotosix-core/src/Log/PrivacyBridge.php:93
+msgid "Event"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:67
+#: build/index.js:24
+msgid "Details"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:72
+msgid "No events found."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/LogPage.php:91
+msgid "Older events"
+msgstr ""
+
+#. translators: %s: product name
+#: vendor-prefixed/rotosix-core/src/Log/PrivacyBridge.php:43
+#, php-format
+msgid "%s rollback snapshots"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Log/PrivacyBridge.php:149
+msgid "Some quarantined objects holding personal data could not be deleted yet; they are deleted when their quarantine ends."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Notify/AlertSettings.php:30
+msgid "Alerts"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Notify/AlertSettings.php:37
+msgid "Alert email (default: site administrator)"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Notify/AlertSettings.php:44
+msgid "Webhook URL (https only)"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Notify/AlertSettings.php:58
+msgid "The webhook URL must use https."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Notify/AlertSettings.php:60
+msgid "The host name of the webhook URL could not be resolved. Check it and try again."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Notify/AlertSettings.php:62
+msgid "The webhook URL must not contain a user name or password."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Notify/AlertSettings.php:64
+msgid "The webhook host must be reachable over IPv4: WordPress sends webhooks over IPv4 only."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Notify/AlertSettings.php:66
+msgid "The webhook URL must point to a public host."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Notify/AlertSettings.php:75
+msgid "Webhook signing secret"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Notify/HealthCheck.php:90
+msgid "The check could not be completed"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Notify/HealthCheck.php:92
+msgid "The check took longer than five seconds or failed, so it was stopped. Try again later."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Notify/NoticeCenter.php:198
+msgid "Dismiss"
+msgstr ""
+
+#. translators: %s: number of items
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:141
+#, php-format
+msgid "Deleting data on uninstall is enabled while %s unrestored item or rollbackable batch still exists; it will be permanently lost."
+msgid_plural "Deleting data on uninstall is enabled while %s unrestored items or rollbackable batches still exist; they will be permanently lost."
+msgstr[0] ""
+msgstr[1] ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:322
+msgid "Settings saved."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:330
+msgid "Settings were not saved. Fix the highlighted fields and try again."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:359
+msgid "Save settings"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:383
+msgid "The settings were not imported."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:489
+msgid "A secret is stored. Leave the field blank to keep it."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:490
+msgid "Remove the stored secret"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:504
+msgid "Please confirm"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:530
+msgid "Confirm and save"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:531
+#: build/index.js:16
+msgid "Cancel"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:542
+msgid "Export and import"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:544
+msgid "Export settings (JSON)"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:549
+#: vendor-prefixed/rotosix-core/src/Settings/SettingsShell.php:551
+msgid "Import settings"
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/Validator.php:30
+msgid "Invalid value."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/Validator.php:50
+msgid "This value contains characters that are not allowed."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/Validator.php:54
+msgid "This field is required."
+msgstr ""
+
+#. translators: %d: maximum length
+#: vendor-prefixed/rotosix-core/src/Settings/Validator.php:60
+#, php-format
+msgid "Use at most %d characters."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/Validator.php:74
+msgid "Enter a valid URL (http or https)."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/Validator.php:79
+msgid "Enter a valid email address."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/Validator.php:85
+msgid "Choose one of the available options."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/Validator.php:138
+msgid "Enter a number."
+msgstr ""
+
+#: vendor-prefixed/rotosix-core/src/Settings/Validator.php:141
+msgid "Enter a whole number."
+msgstr ""
+
+#. translators: 1: minimum, 2: maximum
+#: vendor-prefixed/rotosix-core/src/Settings/Validator.php:148
+#, php-format
+msgid "Enter a value between %1$s and %2$s."
+msgstr ""
+
+#. translators: %s: minimum
+#: vendor-prefixed/rotosix-core/src/Settings/Validator.php:152
+#, php-format
+msgid "Enter a value of %s or more."
+msgstr ""
+
+#. translators: %s: maximum
+#: vendor-prefixed/rotosix-core/src/Settings/Validator.php:156
+#, php-format
+msgid "Enter a value of %s or less."
+msgstr ""
+
+#: build/index.js:1
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#. translators: %s: size in megabytes
+#: build/index.js:2
+#, js-format
+msgid "%s MB"
+msgstr ""
+
+#. translators: %s: size in kilobytes
+#: build/index.js:3
+#, js-format
+msgid "%s KB"
+msgstr ""
+
+#: build/index.js:3
+#: build/index.js:33
+msgid "(empty)"
+msgstr ""
+
+#. translators: %s: attribute number
+#: build/index.js:5
+#, js-format
+msgid "Attribute %s name"
+msgstr ""
+
+#. translators: %s: attribute number
+#: build/index.js:7
+#, js-format
+msgid "Attribute %s values"
+msgstr ""
+
+#. translators: %s: attribute number
+#: build/index.js:8
+#, js-format
+msgid "Attribute %s visible"
+msgstr ""
+
+#. translators: %s: attribute number
+#: build/index.js:10
+#, js-format
+msgid "Attribute %s global"
+msgstr ""
+
+#. translators: %s: attribute number
+#: build/index.js:11
+#, js-format
+msgid "Attribute %s default"
+msgstr ""
+
+#. translators: %s: attribute name
+#: build/index.js:13
+#, js-format
+msgid "Attribute \"%s\""
+msgstr ""
+
+#. translators: %s: attribute name
+#: build/index.js:14
+#, js-format
+msgid "Values of the parent attribute \"%s\""
+msgstr ""
+
+#. translators: %s: attribute name
+#: build/index.js:15
+#, js-format
+msgid "Parent attribute \"%s\" used for variations"
+msgstr ""
+
+#: build/index.js:15
+#: build/index.js:31
+msgid "Attributes"
+msgstr ""
+
+#. translators: %s: position of the image in the Images column (1 = main image)
+#: build/index.js:16
+#, js-format
+msgid "Image %s"
+msgstr ""
+
+#: build/index.js:16
+#: build/index.js:20
+#: build/index.js:51
+msgid "Rows"
+msgstr ""
+
+#: build/index.js:16
+msgid "Created"
+msgstr ""
+
+#: build/index.js:16
+msgid "Updated"
+msgstr ""
+
+#: build/index.js:16
+#: build/index.js:34
+#: build/index.js:36
+msgid "Unchanged"
+msgstr ""
+
+#. translators: Rows found written after an interruption of the import; whether they were created or updated is not known.
+#: build/index.js:17
+msgid "Recovered"
+msgstr ""
+
+#: build/index.js:17
+#: build/index.js:47
+#: build/index.js:51
+msgid "Skipped"
+msgstr ""
+
+#: build/index.js:17
+#: build/index.js:47
+msgid "Warnings"
+msgstr ""
+
+#. translators: 1: rows checked, 2: total rows
+#: build/index.js:18
+#, js-format
+msgid "Checking the file: %1$s of %2$s rows"
+msgstr ""
+
+#: build/index.js:18
+msgid "Waiting in the background queue"
+msgstr ""
+
+#: build/index.js:18
+msgid "Progress"
+msgstr ""
+
+#. translators: %s: position in queue
+#: build/index.js:19
+#, js-format
+msgid "(position %s)"
+msgstr ""
+
+#: build/index.js:19
+msgid "The background queue does not seem to be running (WP-Cron may be disabled or blocked), so this job will not move on by itself."
+msgstr ""
+
+#: build/index.js:19
+msgid "Advance in this page"
+msgstr ""
+
+#: build/index.js:19
+msgid "Stop"
+msgstr ""
+
+#: build/index.js:19
+msgid "Nothing could run this time: another job has to finish first, another window is advancing this one, or it waits for a retry. The page tries again every few seconds."
+msgstr ""
+
+#: build/index.js:19
+msgid "No rows."
+msgstr ""
+
+#: build/index.js:19
+msgid "Previous page"
+msgstr ""
+
+#. translators: %s: page number
+#: build/index.js:20
+#, js-format
+msgid "Page %s"
+msgstr ""
+
+#: build/index.js:20
+msgid "Next page"
+msgstr ""
+
+#: build/index.js:20
+msgid "Code"
+msgstr ""
+
+#: build/index.js:20
+msgid "What it means"
+msgstr ""
+
+#: build/index.js:20
+#: build/index.js:34
+msgid "Recover"
+msgstr ""
+
+#: build/index.js:20
+msgid "Resume"
+msgstr ""
+
+#: build/index.js:20
+msgid "Pause"
+msgstr ""
+
+#: build/index.js:20
+msgid "Abandon"
+msgstr ""
+
+#: build/index.js:20
+#: build/index.js:23
+msgid "Cancel import"
+msgstr ""
+
+#: build/index.js:20
+msgid "Download failed rows (CSV)"
+msgstr ""
+
+#: build/index.js:20
+msgid "The original file has been deleted, so the failed rows cannot be retried. Upload the corrected failed-rows CSV as a new import instead."
+msgstr ""
+
+#: build/index.js:20
+msgid "Failed rows can be retried when the import has ended."
+msgstr ""
+
+#. translators: %s: number of failed rows
+#: build/index.js:21
+#, js-format
+msgid "Retry failed rows (%s)"
+msgstr ""
+
+#. translators: %s: number of images
+#: build/index.js:22
+#, js-format
+msgid "%s image download was queued again."
+msgid_plural "%s image downloads were queued again."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:22
+msgid "Retry images only"
+msgstr ""
+
+#. translators: %s: number of variable products
+#: build/index.js:23
+#, js-format
+msgid "Re-sync done: %s variable product was synchronised with its variations, and the term counts were updated."
+msgid_plural "Re-sync done: %s variable products were synchronised with their variations, and the term counts were updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:23
+msgid "Re-sync products"
+msgstr ""
+
+#: build/index.js:23
+msgid "Retry without a rollback point?"
+msgstr ""
+
+#: build/index.js:23
+msgid "Retry without rollback point"
+msgstr ""
+
+#: build/index.js:23
+msgid "There is not enough room to store the snapshots needed for a rollback. You can retry anyway, but then this import, with its retries, can no longer be rolled back."
+msgstr ""
+
+#: build/index.js:23
+msgid "Abandon this import?"
+msgstr ""
+
+#: build/index.js:23
+msgid "Cancel this import?"
+msgstr ""
+
+#: build/index.js:23
+msgid "Abandon import"
+msgstr ""
+
+#: build/index.js:23
+msgid "Rows that were already imported stay imported (use the rollback after cancelling if you want to undo them). No further rows are processed."
+msgstr ""
+
+#: build/index.js:23
+msgid "Import products from a CSV file, safely"
+msgstr ""
+
+#: build/index.js:23
+msgid "CatalogRelay checks your file first and shows exactly what would change, so bad rows are found before anything is written."
+msgstr ""
+
+#: build/index.js:23
+msgid "If something goes wrong, you can retry only the failed rows, and roll the whole import back without undoing the stock your customers already bought."
+msgstr ""
+
+#: build/index.js:23
+#: build/index.js:53
+msgid "Start import"
+msgstr ""
+
+#: build/index.js:23
+#: build/index.js:27
+msgid "Download sample CSV"
+msgstr ""
+
+#: build/index.js:23
+#: build/index.js:24
+#: build/index.js:55
+msgid "Import history"
+msgstr ""
+
+#. translators: %s: number of days
+#: build/index.js:24
+#, js-format
+msgid "Rollback points are kept for %s day after an import."
+msgid_plural "Rollback points are kept for %s days after an import."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:24
+msgid "Change in settings"
+msgstr ""
+
+#: build/index.js:24
+msgid "Previous imports, newest first"
+msgstr ""
+
+#: build/index.js:24
+#: build/index.js:31
+#: build/index.js:33
+#: build/index.js:48
+msgid "Status"
+msgstr ""
+
+#: build/index.js:24
+#: build/index.js:47
+msgid "File"
+msgstr ""
+
+#: build/index.js:24
+msgid "Rows (failed)"
+msgstr ""
+
+#: build/index.js:24
+#: build/index.js:47
+msgid "Started"
+msgstr ""
+
+#: build/index.js:24
+msgid "Snapshots expire"
+msgstr ""
+
+#: build/index.js:24
+msgid "Actions"
+msgstr ""
+
+#. translators: %s: job number
+#: build/index.js:24
+#, js-format
+msgid "Retry of #%s"
+msgstr ""
+
+#. translators: %s: job number
+#: build/index.js:24
+#, js-format
+msgid "of job %s"
+msgstr ""
+
+#: build/index.js:24
+msgid "Load older imports"
+msgstr ""
+
+#: build/index.js:24
+msgid "UTF-8"
+msgstr ""
+
+#: build/index.js:24
+msgid "UTF-8 with BOM"
+msgstr ""
+
+#: build/index.js:24
+msgid "UTF-16 (little endian)"
+msgstr ""
+
+#: build/index.js:24
+msgid "Windows-1252 (Western European)"
+msgstr ""
+
+#: build/index.js:24
+msgid "Comma ( , )"
+msgstr ""
+
+#: build/index.js:24
+msgid "Semicolon ( ; )"
+msgstr ""
+
+#: build/index.js:24
+msgid "Tab"
+msgstr ""
+
+#: build/index.js:24
+msgid "Pipe ( | )"
+msgstr ""
+
+#: build/index.js:24
+msgid "Preview of the first rows"
+msgstr ""
+
+#. translators: %s: file name
+#: build/index.js:25
+#, js-format
+msgid "First rows of %s"
+msgstr ""
+
+#. translators: %s: column number
+#: build/index.js:25
+#: build/index.js:32
+#, js-format
+msgid "Column %s"
+msgstr ""
+
+#. translators: 1: file name, 2: number of rows
+#: build/index.js:26
+#, js-format
+msgid "%1$s uploaded: %2$s data row found."
+msgid_plural "%1$s uploaded: %2$s data rows found."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:26
+msgid "Preview updated."
+msgstr ""
+
+#: build/index.js:26
+msgid "Step 1: Upload your CSV file"
+msgstr ""
+
+#: build/index.js:26
+msgid "CSV file"
+msgstr ""
+
+#. translators: %s: size
+#: build/index.js:27
+#, js-format
+msgid "Maximum upload size: %s. Excel exports in UTF-8, UTF-16 or Windows-1252 and the separators comma, semicolon, tab and pipe are detected automatically."
+msgstr ""
+
+#. translators: 1: file size, 2: limit
+#: build/index.js:28
+#, js-format
+msgid "This file is %1$s, larger than the upload limit of %2$s on this server."
+msgstr ""
+
+#: build/index.js:28
+msgid "Put it in the server incoming directory and choose it below."
+msgstr ""
+
+#: build/index.js:28
+msgid "Ask your host to raise upload_max_filesize, or have an administrator configure the server incoming directory."
+msgstr ""
+
+#: build/index.js:28
+msgid "Choose a CSV file first."
+msgstr ""
+
+#: build/index.js:28
+msgid "Upload and preview"
+msgstr ""
+
+#: build/index.js:28
+msgid "Or choose a file from the server incoming directory"
+msgstr ""
+
+#: build/index.js:28
+msgid "Choose a file…"
+msgstr ""
+
+#: build/index.js:28
+msgid "Use this file"
+msgstr ""
+
+#: build/index.js:28
+msgid "Check how the file is read"
+msgstr ""
+
+#. translators: 1: number of data rows, 2: number of columns
+#: build/index.js:29
+#, js-format
+msgid "%1$s data row, %2$s columns. If the characters or columns look wrong below, change the encoding or the separator."
+msgid_plural "%1$s data rows, %2$s columns. If the characters or columns look wrong below, change the encoding or the separator."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:29
+msgid "Encoding"
+msgstr ""
+
+#: build/index.js:29
+msgid "Column separator"
+msgstr ""
+
+#: build/index.js:29
+msgid "Continue to column mapping"
+msgstr ""
+
+#: build/index.js:29
+msgid "Default"
+msgstr ""
+
+#. translators: %s: template name
+#: build/index.js:30
+#, js-format
+msgid "Use my saved template \"%s\""
+msgstr ""
+
+#: build/index.js:30
+#: build/index.js:31
+msgid "Step 2: Match the columns"
+msgstr ""
+
+#: build/index.js:30
+#: build/index.js:32
+msgid "Back"
+msgstr ""
+
+#: build/index.js:30
+msgid "Choose at least one field to update, or choose \"All mapped fields\"."
+msgstr ""
+
+#. translators: %s: field names
+#: build/index.js:31
+#, js-format
+msgid "More than one column is mapped to the same field (%s). Choose \"Do not import\" for the extra columns."
+msgstr ""
+
+#: build/index.js:31
+msgid "Map at least one matching column: ID or SKU. Without it, products cannot be matched."
+msgstr ""
+
+#: build/index.js:31
+msgid "Matching"
+msgstr ""
+
+#: build/index.js:31
+msgid "Structure"
+msgstr ""
+
+#: build/index.js:31
+msgid "Content"
+msgstr ""
+
+#: build/index.js:31
+#: build/index.js:33
+msgid "Price"
+msgstr ""
+
+#: build/index.js:31
+msgid "Shipping and size"
+msgstr ""
+
+#: build/index.js:31
+msgid "Tax"
+msgstr ""
+
+#: build/index.js:31
+msgid "Categories and tags"
+msgstr ""
+
+#: build/index.js:31
+msgid "Other"
+msgstr ""
+
+#: build/index.js:31
+msgid "These columns of your saved template are missing in this file and will NOT be imported:"
+msgstr ""
+
+#. translators: 1: column header, 2: field label
+#: build/index.js:32
+#, js-format
+msgid "Column \"%1$s\" (mapped to %2$s)"
+msgstr ""
+
+#: build/index.js:32
+msgid "Column mapping"
+msgstr ""
+
+#: build/index.js:32
+msgid "Which product field each column of your file is imported into"
+msgstr ""
+
+#: build/index.js:32
+msgid "Column in file"
+msgstr ""
+
+#: build/index.js:32
+msgid "Example value"
+msgstr ""
+
+#: build/index.js:32
+msgid "Import as"
+msgstr ""
+
+#: build/index.js:32
+msgid "State"
+msgstr ""
+
+#: build/index.js:32
+msgid "Mapped"
+msgstr ""
+
+#: build/index.js:32
+msgid "Duplicate: another column is mapped to this field"
+msgstr ""
+
+#: build/index.js:32
+msgid "Not mapped: this column will not be imported"
+msgstr ""
+
+#: build/index.js:32
+msgid "Ignored (internal column)"
+msgstr ""
+
+#: build/index.js:32
+msgid "Do not import"
+msgstr ""
+
+#: build/index.js:32
+msgid "What should be imported?"
+msgstr ""
+
+#: build/index.js:32
+msgid "Create new products and update existing ones"
+msgstr ""
+
+#: build/index.js:32
+msgid "Update existing products only (never create)"
+msgstr ""
+
+#: build/index.js:32
+msgid "Create new products only (never change existing ones)"
+msgstr ""
+
+#: build/index.js:32
+msgid "Update only these fields"
+msgstr ""
+
+#: build/index.js:32
+msgid "All mapped fields"
+msgstr ""
+
+#: build/index.js:32
+msgid "Price and stock only"
+msgstr ""
+
+#: build/index.js:32
+msgid "Price only"
+msgstr ""
+
+#: build/index.js:32
+msgid "Stock only"
+msgstr ""
+
+#: build/index.js:32
+msgid "Choose fields…"
+msgstr ""
+
+#: build/index.js:32
+msgid "Fields to update"
+msgstr ""
+
+#: build/index.js:32
+msgid "If some rows have errors"
+msgstr ""
+
+#: build/index.js:32
+msgid "Import the valid rows and skip the bad ones"
+msgstr ""
+
+#: build/index.js:32
+msgid "Import nothing if any row has an error"
+msgstr ""
+
+#: build/index.js:32
+#: build/index.js:52
+msgid "Decimal separator in the file"
+msgstr ""
+
+#: build/index.js:32
+#: build/index.js:52
+msgid "Point (12.50)"
+msgstr ""
+
+#: build/index.js:32
+#: build/index.js:52
+msgid "Comma (12,50)"
+msgstr ""
+
+#: build/index.js:32
+msgid "Thousands separator in the file"
+msgstr ""
+
+#: build/index.js:32
+msgid "Comma (1,250.00)"
+msgstr ""
+
+#: build/index.js:32
+msgid "Point (1.250,00)"
+msgstr ""
+
+#: build/index.js:32
+msgid "Space (1 250.00)"
+msgstr ""
+
+#: build/index.js:32
+msgid "None (1250.00)"
+msgstr ""
+
+#: build/index.js:32
+msgid "Skip the list of changes (only check the file for errors; faster for very large files)"
+msgstr ""
+
+#: build/index.js:32
+msgid "Template name"
+msgstr ""
+
+#: build/index.js:32
+msgid "Template saved. It is applied automatically to your next import."
+msgstr ""
+
+#: build/index.js:32
+msgid "Replace saved template with this mapping"
+msgstr ""
+
+#: build/index.js:32
+msgid "Save this mapping as template"
+msgstr ""
+
+#: build/index.js:32
+msgid "Template deleted."
+msgstr ""
+
+#: build/index.js:32
+msgid "Delete saved template"
+msgstr ""
+
+#: build/index.js:32
+msgid "Check the file and preview changes"
+msgstr ""
+
+#. translators: %s: date
+#: build/index.js:33
+#, js-format
+msgid "Rollback is no longer possible: the snapshots of this import expired on %s."
+msgstr ""
+
+#: build/index.js:33
+msgid "Rollback is no longer possible: the snapshots of this import were deleted after their retention period."
+msgstr ""
+
+#: build/index.js:33
+msgid "This import has no rollback point (it was started without one)."
+msgstr ""
+
+#: build/index.js:33
+msgid "A rollback is running."
+msgstr ""
+
+#: build/index.js:33
+msgid "Rollback is available when the import has finished."
+msgstr ""
+
+#: build/index.js:33
+msgid "Rollback is available when the retry of this import has finished."
+msgstr ""
+
+#: build/index.js:33
+msgid "This import cannot be rolled back."
+msgstr ""
+
+#: build/index.js:33
+msgid "Created product"
+msgstr ""
+
+#: build/index.js:33
+msgid "Scheduled"
+msgstr ""
+
+#: build/index.js:33
+msgid "Draft"
+msgstr ""
+
+#: build/index.js:33
+msgid "Pending review"
+msgstr ""
+
+#: build/index.js:33
+msgid "Private"
+msgstr ""
+
+#: build/index.js:33
+msgid "Trash"
+msgstr ""
+
+#. translators: 1: regular price, 2: sale price
+#: build/index.js:34
+#, js-format
+msgid "Regular %1$s, sale %2$s"
+msgstr ""
+
+#: build/index.js:34
+msgid "Exists"
+msgstr ""
+
+#: build/index.js:34
+msgid "In the trash"
+msgstr ""
+
+#: build/index.js:34
+msgid "not recorded"
+msgstr ""
+
+#: build/index.js:34
+msgid "Conflict"
+msgstr ""
+
+#: build/index.js:34
+#: build/index.js:36
+#: build/index.js:38
+msgid "Will restore"
+msgstr ""
+
+#: build/index.js:34
+msgid "Will restore (clamped to zero)"
+msgstr ""
+
+#: build/index.js:34
+msgid "Deleted"
+msgstr ""
+
+#: build/index.js:34
+msgid "The rollback stopped and needs attention."
+msgstr ""
+
+#: build/index.js:34
+msgid "Cancel rollback"
+msgstr ""
+
+#: build/index.js:34
+msgid "Cancel this rollback?"
+msgstr ""
+
+#: build/index.js:34
+msgid "What was already restored stays restored; the rest of the import stays as it is. You can preview and start the rollback again afterwards."
+msgstr ""
+
+#: build/index.js:34
+#: build/index.js:36
+msgid "Preview rollback"
+msgstr ""
+
+#: build/index.js:34
+#: build/index.js:40
+msgid "Download conflict list (CSV)"
+msgstr ""
+
+#: build/index.js:34
+msgid "The rollback was started. This page updates while it runs."
+msgstr ""
+
+#. translators: 1: entries done, 2: entries to roll back
+#: build/index.js:34
+#: build/index.js:47
+#, js-format
+msgid "Rolling back: %1$s of %2$s entries"
+msgstr ""
+
+#. translators: 1: number of changes, 2: number of conflicts
+#: build/index.js:35
+#, js-format
+msgid "The rollback preview is ready: %1$s change can be restored, %2$s conflicts."
+msgid_plural "The rollback preview is ready: %1$s changes can be restored, %2$s conflicts."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:35
+msgid "Roll back restores the prices, stock and status this import changed, and removes the products it created. Products edited after the import are listed as conflicts and are only restored if you choose so. Other fields (names, descriptions, images, SKU, categories, tags, attributes, dimensions and the like) stay as imported."
+msgstr ""
+
+#. translators: %s: date
+#: build/index.js:36
+#, js-format
+msgid "The rollback point is kept until %s."
+msgstr ""
+
+#. translators: 1: entries done, 2: entries of the rollback point
+#: build/index.js:36
+#: build/index.js:47
+#, js-format
+msgid "Preparing the rollback preview: %1$s of %2$s entries"
+msgstr ""
+
+#: build/index.js:36
+msgid "The rollback preview could not be created."
+msgstr ""
+
+#: build/index.js:36
+#: build/index.js:40
+msgid "Discard preview"
+msgstr ""
+
+#: build/index.js:36
+msgid "Rollback preview"
+msgstr ""
+
+#: build/index.js:36
+#: build/index.js:38
+msgid "Conflicts"
+msgstr ""
+
+#: build/index.js:36
+msgid "Deleted since"
+msgstr ""
+
+#: build/index.js:36
+msgid "Stock set to zero"
+msgstr ""
+
+#: build/index.js:36
+msgid "Stock is restored by the difference the import made, not to an old absolute number: if the import added 5 units and customers have bought 3 since, the rollback removes those 5 and the 3 sold units stay sold."
+msgstr ""
+
+#. translators: %s: number of products
+#: build/index.js:37
+#, js-format
+msgid "This site has no trash (EMPTY_TRASH_DAYS is 0): the %s product this import created is deleted for good instead of being moved to the trash."
+msgid_plural "This site has no trash (EMPTY_TRASH_DAYS is 0): the %s products this import created are deleted for good instead of being moved to the trash."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of products
+#: build/index.js:38
+#, js-format
+msgid "%s product would end up with negative stock; its stock is set to zero instead."
+msgid_plural "%s products would end up with negative stock; their stock is set to zero instead."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:38
+msgid "Conflicts were changed after the import (price or status edited, product edited, or used in orders). They are kept as they are unless you tick \"Force restore\"."
+msgstr ""
+
+#: build/index.js:38
+#: build/index.js:52
+msgid "Show"
+msgstr ""
+
+#: build/index.js:38
+#: build/index.js:51
+msgid "Everything"
+msgstr ""
+
+#: build/index.js:38
+msgid "Unchanged or deleted"
+msgstr ""
+
+#: build/index.js:38
+msgid "What the rollback would do, per product and field"
+msgstr ""
+
+#: build/index.js:38
+msgid "Product"
+msgstr ""
+
+#: build/index.js:38
+#: build/index.js:52
+msgid "Field"
+msgstr ""
+
+#: build/index.js:38
+msgid "Now"
+msgstr ""
+
+#: build/index.js:38
+msgid "Before import"
+msgstr ""
+
+#: build/index.js:38
+msgid "After import"
+msgstr ""
+
+#: build/index.js:38
+msgid "After rollback"
+msgstr ""
+
+#: build/index.js:38
+msgid "Force restore"
+msgstr ""
+
+#: build/index.js:38
+msgid "Nothing in this view."
+msgstr ""
+
+#. translators: 1: field, 2: product id
+#: build/index.js:39
+#, js-format
+msgid "Force restore %1$s of product %2$s"
+msgstr ""
+
+#. translators: %s: number of changes
+#: build/index.js:40
+#, js-format
+msgid "Roll back %s change"
+msgid_plural "Roll back %s changes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:40
+msgid "Roll back this import?"
+msgstr ""
+
+#: build/index.js:40
+msgid "Roll back now"
+msgstr ""
+
+#. translators: 1: number of changes, 2: number of forced conflicts
+#: build/index.js:41
+#, js-format
+msgid "%1$s change will be restored, including %2$s conflicts you chose to force. This cannot be undone."
+msgid_plural "%1$s changes will be restored, including %2$s conflicts you chose to force. This cannot be undone."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: rows imported, 2: rows in the file
+#: build/index.js:43
+#, js-format
+msgid "Imported %1$s of %2$s rows"
+msgstr ""
+
+#. translators: 1: rows retried, 2: rows to retry
+#: build/index.js:45
+#, js-format
+msgid "Retried %1$s of %2$s rows"
+msgstr ""
+
+#. translators: 1: rows checked, 2: rows in the file
+#: build/index.js:47
+#: build/index.js:52
+#, js-format
+msgid "Checked %1$s of %2$s rows"
+msgstr ""
+
+#: build/index.js:47
+msgid "Rows in file"
+msgstr ""
+
+#: build/index.js:47
+msgid "Processed"
+msgstr ""
+
+#: build/index.js:47
+#: build/index.js:52
+msgid "Errors by code"
+msgstr ""
+
+#: build/index.js:47
+#: build/index.js:52
+msgid "Warnings by code"
+msgstr ""
+
+#: build/index.js:47
+#: build/index.js:52
+msgid "Skipped rows by code"
+msgstr ""
+
+#: build/index.js:47
+msgid "Finished"
+msgstr ""
+
+#: build/index.js:47
+msgid "Snapshots kept until"
+msgstr ""
+
+#: build/index.js:47
+msgid "Retry of"
+msgstr ""
+
+#: build/index.js:47
+msgid "Will change"
+msgstr ""
+
+#: build/index.js:47
+msgid "Fixed"
+msgstr ""
+
+#. translators: %s: job number
+#: build/index.js:48
+#, js-format
+msgid "by retry #%s"
+msgstr ""
+
+#: build/index.js:48
+msgid "Row"
+msgstr ""
+
+#: build/index.js:48
+msgid "Code and message"
+msgstr ""
+
+#: build/index.js:48
+msgid "Product ID"
+msgstr ""
+
+#: build/index.js:48
+msgid "Fields"
+msgstr ""
+
+#. translators: %s: status, e.g. Completed
+#: build/index.js:49
+#, js-format
+msgid "The job has ended: %s"
+msgstr ""
+
+#: build/index.js:49
+msgid "Back to the import history"
+msgstr ""
+
+#: build/index.js:49
+#: build/index.js:55
+msgid "Import"
+msgstr ""
+
+#: build/index.js:49
+msgid "Retry"
+msgstr ""
+
+#: build/index.js:49
+msgid "← Import history"
+msgstr ""
+
+#. translators: 1: Import/Retry, 2: job number
+#: build/index.js:50
+#, js-format
+msgid "%1$s #%2$s"
+msgstr ""
+
+#: build/index.js:50
+msgid "This job has not reported progress for more than five minutes. Use Recover to continue it, or Abandon to stop it."
+msgstr ""
+
+#: build/index.js:50
+#: build/index.js:54
+msgid "Nothing was imported: the file had errors and the import was set to stop when any row has an error."
+msgstr ""
+
+#. translators: %s: number of images
+#: build/index.js:51
+#: build/index.js:55
+#, js-format
+msgid "%s image is still being downloaded in the background."
+msgid_plural "%s images are still being downloaded in the background."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:51
+msgid "Show rows with status"
+msgstr ""
+
+#: build/index.js:51
+msgid "All recorded rows"
+msgstr ""
+
+#: build/index.js:51
+msgid "Recorded rows of this job (failed, warning and skipped rows)"
+msgstr ""
+
+#: build/index.js:51
+msgid "No rows with this status."
+msgstr ""
+
+#: build/index.js:51
+msgid "The separators were changed: check the file again first."
+msgstr ""
+
+#: build/index.js:51
+msgid "Nothing would be imported because rows have errors."
+msgstr ""
+
+#: build/index.js:51
+msgid "Nothing would be imported: every row has an error or is skipped."
+msgstr ""
+
+#: build/index.js:51
+msgid "Nothing would change: the file has no new products and no changes to existing ones."
+msgstr ""
+
+#: build/index.js:51
+msgid "Only changes"
+msgstr ""
+
+#: build/index.js:51
+msgid "Only errors"
+msgstr ""
+
+#: build/index.js:51
+msgid "Only warnings"
+msgstr ""
+
+#: build/index.js:51
+msgid "Only skipped rows"
+msgstr ""
+
+#: build/index.js:51
+msgid "Step 3: Check the file and preview the changes"
+msgstr ""
+
+#. translators: %s: number of rows
+#: build/index.js:52
+#, js-format
+msgid "Check finished: %s row examined. Nothing has been changed yet."
+msgid_plural "Check finished: %s rows examined. Nothing has been changed yet."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:52
+msgid "Try again"
+msgstr ""
+
+#: build/index.js:52
+msgid "The check did not finish. Go back and try again."
+msgstr ""
+
+#: build/index.js:52
+msgid "Some rows have errors and the import is set to stop when any row has an error, so nothing would be imported. Fix the file, or go back and change this option."
+msgstr ""
+
+#: build/index.js:52
+msgid "Rows with errors will be skipped; all valid rows are imported."
+msgstr ""
+
+#: build/index.js:52
+msgid "Some prices use a different decimal separator than expected. Choose the separator your file uses and check again."
+msgstr ""
+
+#: build/index.js:52
+msgid "Check again"
+msgstr ""
+
+#: build/index.js:52
+msgid "Rows and changes"
+msgstr ""
+
+#: build/index.js:52
+msgid "Rows with issues"
+msgstr ""
+
+#: build/index.js:52
+msgid "All fields"
+msgstr ""
+
+#. translators: %s: number of changes listed
+#: build/index.js:53
+#, js-format
+msgid "Only the first %s change is listed here. The import still applies every change."
+msgid_plural "Only the first %s changes are listed here. The import still applies every change."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:53
+msgid "Rows of the check, with the changes the import would make"
+msgstr ""
+
+#: build/index.js:53
+msgid "No rows in this view."
+msgstr ""
+
+#: build/index.js:53
+msgid "Download issue list (CSV)"
+msgstr ""
+
+#: build/index.js:53
+msgid "Download changes (CSV)"
+msgstr ""
+
+#: build/index.js:53
+msgid "Back to column mapping"
+msgstr ""
+
+#: build/index.js:53
+msgid "Import without a rollback point?"
+msgstr ""
+
+#: build/index.js:53
+msgid "Import without rollback point"
+msgstr ""
+
+#: build/index.js:53
+msgid "There is not enough room to store the snapshots needed for a rollback. You can import anyway, but this import cannot be rolled back afterwards."
+msgstr ""
+
+#: build/index.js:53
+msgid "Step 5: Result"
+msgstr ""
+
+#. translators: 1: processed, 2: total
+#: build/index.js:54
+#, js-format
+msgid "Processed %1$s of %2$s row."
+msgid_plural "Processed %1$s of %2$s rows."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:55
+msgid "Open import details (rows, rollback)"
+msgstr ""
+
+#: build/index.js:55
+msgid "Import another file"
+msgstr ""
+
+#: build/index.js:55
+msgid "Step 4: Import"
+msgstr ""
+
+#: build/index.js:55
+msgid "This import has not reported progress for more than five minutes. Use Recover to continue it, or Abandon to stop it."
+msgstr ""
+
+#: build/index.js:55
+msgid "The import runs in the background. You can close this page and come back later: it keeps going, and its progress is shown in the import history."
+msgstr ""
+
+#: build/index.js:55
+msgid "Upload"
+msgstr ""
+
+#: build/index.js:55
+msgid "Map columns"
+msgstr ""
+
+#: build/index.js:55
+msgid "Check and preview"
+msgstr ""
+
+#: build/index.js:55
+msgid "Import steps"
+msgstr ""
+
+#: build/index.js:55
+msgid "(done)"
+msgstr ""
+
+#. translators: 1: step number, 2: total
+#: build/index.js:55
+#, js-format
+msgid "(current step, %1$s of %2$s)"
+msgstr ""
+
+#: build/index.js:55
+msgid "(not started)"
+msgstr ""
+
+#: build/index.js:55
+msgid "CatalogRelay importer"
+msgstr ""
+
+#: build/index.js:55
+msgid "CatalogRelay"
+msgstr ""
+
+#: build/index.js:55
+msgid "New import"
+msgstr ""
